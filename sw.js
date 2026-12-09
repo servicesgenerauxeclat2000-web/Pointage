@@ -3,7 +3,7 @@
  * À chaque modification de l'appli, augmentez le numéro de VERSION ci-dessous
  * (eclat-v2, eclat-v3…) pour que les téléphones prennent la nouvelle version.
  */
-const VERSION = 'eclat-v1';
+const VERSION = 'eclat-v2';
 const FICHIERS = ['./', './index.html', './config.js', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 const LECTEUR_QR = 'https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js';
 
